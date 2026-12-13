@@ -17,7 +17,7 @@ source=("opencode::git+https://github.com/anomalyco/opencode.git#branch=dev"
         'opencode-desktop.desktop'
         'opencode-desktop.apparmor')
 sha256sums=('SKIP'
-            '3b86d38cb23717f7e617aab66bb77fbef4041001b66320fc79e87eed76d90825'
+            'e7986432c5bbd1fd5fff8664ad5d03d3204cb15f8412e0545c770aa030648b40'
             '9989092e81835215a7bb9ed1a000c7e634869a8498504f8e8e39b636101d8027')
 
 pkgver() {

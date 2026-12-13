@@ -32,7 +32,7 @@ pkgbase = opencode-desktop-git
 	source = opencode-desktop.desktop
 	source = opencode-desktop.apparmor
 	sha256sums = SKIP
-	sha256sums = 3b86d38cb23717f7e617aab66bb77fbef4041001b66320fc79e87eed76d90825
+	sha256sums = e7986432c5bbd1fd5fff8664ad5d03d3204cb15f8412e0545c770aa030648b40
 	sha256sums = 9989092e81835215a7bb9ed1a000c7e634869a8498504f8e8e39b636101d8027
 
 pkgname = opencode-desktop-git
