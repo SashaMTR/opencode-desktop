@@ -57,9 +57,11 @@ jobs:
           import re
           from pathlib import Path
           new = "$new"
+          base = "$base"
           p = Path("PKGBUILD")
           t = p.read_text()
           t = re.sub(r"^pkgver=.*$", "pkgver=" + new, t, count=1, flags=re.M)
+          t = re.sub(r"^upstream_base=.*$", "upstream_base='" + base + "'", t, count=1, flags=re.M)
           p.write_text(t)
           p = Path(".SRCINFO")
           t = p.read_text()
