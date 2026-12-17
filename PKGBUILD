@@ -1,6 +1,6 @@
 # Maintainer: Sasha Marie te Rehorst <sasha.marieterehorst@gmail.com>
 pkgname=opencode-desktop-git
-pkgver=process-daemon-v0.6.1.dev.r5376.gfea9597
+pkgver=process-daemon-v0.6.1.dev.r5379.gf31f18c
 pkgrel=1
 upstream_base='process-daemon-v0.6.1'
 pkgdesc='OpenCode desktop client (dev branch)'
