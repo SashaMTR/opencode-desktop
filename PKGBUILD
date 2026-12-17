@@ -1,8 +1,8 @@
 # Maintainer: Sasha Marie te Rehorst <sasha.marieterehorst@gmail.com>
 pkgname=opencode-desktop-git
-pkgver=process-daemon-v0.6.1.dev.r5381.g05aa443
+pkgver=2.6.0.dev.r5385.gd37b10c
 pkgrel=1
-upstream_base='process-daemon-v0.6.1'
+upstream_base='2.6.0'
 pkgdesc='OpenCode desktop client (dev branch)'
 arch=('x86_64')
 url='https://github.com/anomalyco/opencode'
